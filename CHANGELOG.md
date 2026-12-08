@@ -6,6 +6,8 @@
 - Add an accessible GitHub icon to the panel header.
 - Add installation, usage, permissions, troubleshooting and development documentation.
 - Add update metadata consistency checks and GitHub Actions validation.
+- Publish a Greasy Fork edition with a pinned, integrity-checked encoder.
+- Add actual Envato screenshots and a silent GIF walkthrough to the README and release.
 
 ## 4.5.1
 

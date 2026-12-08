@@ -3,8 +3,26 @@
 A compact, colourful Tampermonkey panel for Envato audio previews. Select the exact song or version, download its original audio, or convert it to a real MP3 in your browser.
 
 [![Install userscript](https://img.shields.io/badge/Install-userscript-D6F46A?style=for-the-badge&labelColor=20221E)](https://raw.githubusercontent.com/foxcornlab/envato-preview-deck/main/envato-preview-downloader.user.js)
+[![Greasy Fork](https://img.shields.io/badge/Greasy_Fork-Install-670000?style=for-the-badge)](https://greasyfork.org/en/scripts/609817-envato-preview-deck-audio-downloads-mp3)
 [![Get Tampermonkey](https://img.shields.io/badge/Get-Tampermonkey-FF795E?style=for-the-badge&labelColor=20221E)](https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)
 [![Script checks](https://github.com/foxcornlab/envato-preview-deck/actions/workflows/checks.yml/badge.svg)](https://github.com/foxcornlab/envato-preview-deck/actions/workflows/checks.yml)
+
+## Watch the deck in action
+
+![Actual Envato workflow: select a version, convert and request the MP3 download](docs/media/envato-demo.gif)
+
+*A silent walkthrough made from real Envato page captures: start screen → version 01 → version 02 → local encoding → download requested. Sampled states, not a speed benchmark. [Capture notes](docs/media/README.md).*
+
+| Before selection | Selected version | Current GitHub edition |
+| :---: | :---: | :---: |
+| <img src="docs/media/deck-start.jpg" width="240" alt="Start screen asks you to play the required song"> | <img src="docs/media/deck-selected.jpg" width="240" alt="Selected song, author, version and download options"> | <img src="docs/media/deck-current.jpg" width="240" alt="Version 4.6 panel with the GitHub icon"> |
+
+<details>
+<summary>See the deck on the actual Envato page</summary>
+
+![Envato native player and Preview Deck together](docs/media/envato-overview.jpg)
+
+</details>
 
 ## Install
 
@@ -106,6 +124,7 @@ After editing the userscript metadata or version:
 
 ```sh
 npm run metadata
+npm run build:greasyfork
 npm test
 ```
 
@@ -118,3 +137,9 @@ Based on **Envato Elements — MP3 Downloader v3.1**, credited to **Agent-045**,
 The bundled **lamejs 1.2.1** MP3 encoder is a separate third-party component under **LGPL-3.0**. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), [LICENSE](LICENSE), and [LICENSES](LICENSES). No claim is made that third-party code is relicensed under the application licence.
 
 This is an independent community script, not affiliated with or endorsed by Envato or Tampermonkey. Use audio in accordance with the rights and licence applicable to it.
+
+## Greasy Fork edition
+
+Install from **[the official Greasy Fork listing](https://greasyfork.org/en/scripts/609817-envato-preview-deck-audio-downloads-mp3)**.
+
+The `dist/envato-preview-deck.greasyfork.user.js` edition keeps the application code readable and loads lamejs 1.2.1 from jsDelivr with a pinned SHA-256 integrity hash to follow Greasy Fork’s library rules. It omits GitHub update directives so Greasy Fork can provide its native updates. The main GitHub edition bundles its encoder and uses GitHub updates. Install one edition at a time.

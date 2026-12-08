@@ -5,7 +5,10 @@
   "description": "A Tampermonkey audio preview deck for Envato with local MP3 conversion.",
   "scripts": {
     "metadata": "node scripts/sync-metadata.cjs",
-    "test": "node --check envato-preview-downloader.user.js && node scripts/sync-metadata.cjs --check && node test-startup.cjs && node test-mp3.cjs"
+    "test": "node --check envato-preview-downloader.user.js && node scripts/sync-metadata.cjs --check && node test-startup.cjs && node test-mp3.cjs && node scripts/build-greasyfork.cjs --check && node --check dist/envato-preview-deck.greasyfork.user.js",
+    "build:greasyfork": "node scripts/build-greasyfork.cjs"
   },
-  "engines": { "node": ">=22" }
+  "engines": {
+    "node": ">=22"
+  }
 }
