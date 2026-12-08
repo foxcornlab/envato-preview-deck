@@ -1,0 +1,11 @@
+{
+  "name": "envato-preview-deck",
+  "version": "4.6.0",
+  "private": true,
+  "description": "A Tampermonkey audio preview deck for Envato with local MP3 conversion.",
+  "scripts": {
+    "metadata": "node scripts/sync-metadata.cjs",
+    "test": "node --check envato-preview-downloader.user.js && node scripts/sync-metadata.cjs --check && node test-startup.cjs && node test-mp3.cjs"
+  },
+  "engines": { "node": ">=22" }
+}
